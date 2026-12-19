@@ -1,0 +1,5 @@
+{"file": ".trellis/spec/backend/index.md", "reason": "Project conventions"}
+{"file": ".trellis/spec/backend/quality-guidelines.md", "reason": "Project conventions"}
+{"file": ".trellis/spec/frontend/index.md", "reason": "Project conventions"}
+{"file": ".trellis/spec/frontend/quality-guidelines.md", "reason": "Project conventions"}
+{"file": ".trellis/spec/deploy/docker-deployment.md", "reason": "Project conventions"}

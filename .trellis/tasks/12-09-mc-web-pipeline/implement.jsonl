@@ -1,0 +1,5 @@
+{"file": ".trellis/tasks/12-09-media-compression-live/design.md", "reason": "Shared cross-child contract"}
+{"file": ".trellis/spec/frontend/index.md", "reason": "Frontend spec index"}
+{"file": ".trellis/spec/frontend/quality-guidelines.md", "reason": "Frontend quality rules"}
+{"file": ".trellis/spec/frontend/directory-structure.md", "reason": "Frontend file layout"}
+{"file": ".trellis/spec/deploy/release-pipeline.md", "reason": "CI workflow contract (adding test:unit step)"}

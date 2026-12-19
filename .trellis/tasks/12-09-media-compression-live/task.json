@@ -1,0 +1,31 @@
+{
+  "id": "media-compression-live",
+  "name": "media-compression-live",
+  "title": "Media compression and Live photo support",
+  "description": "Browser-side AVIF/WebP compression, optional JXL archive, Android motion photo detection/strip/keep, admin compression policy, multi-variant storage",
+  "status": "planning",
+  "dev_type": null,
+  "scope": null,
+  "package": null,
+  "priority": "P2",
+  "creator": "lichengyu",
+  "assignee": "lichengyu",
+  "createdAt": "2026-12-09",
+  "completedAt": null,
+  "branch": "feat/media-compression-live",
+  "base_branch": "main",
+  "worktree_path": null,
+  "commit": null,
+  "pr_url": null,
+  "subtasks": [],
+  "children": [
+    "12-09-mc-settings-serving",
+    "12-09-mc-upload-server",
+    "12-09-mc-web-pipeline",
+    "12-09-mc-web-ui"
+  ],
+  "parent": null,
+  "relatedFiles": [],
+  "notes": "",
+  "meta": {}
+}
