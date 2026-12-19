@@ -7,6 +7,7 @@ test('registration and login use the public auth routes', async ({ page }, testI
   let loginPath = ''
   await page.route('**/api/auth/**', route => {
     const path = new URL(route.request().url()).pathname
+    if (path.endsWith('/config')) return route.fulfill({ json: { allow_register: true } })
     if (path.endsWith('/register')) registerPath = path
     if (path.endsWith('/login')) loginPath = path
     return route.fulfill({ json: path.endsWith('/login') ? { token: 'test-token', user: { username: 'tester', role: 'admin' } } : { token: 'new-token' } })
@@ -16,14 +17,14 @@ test('registration and login use the public auth routes', async ({ page }, testI
   await page.screenshot({ path: testInfo.outputPath('login-desktop.png'), fullPage: true })
   await page.goto('/register')
   await page.getByLabel('用户名').fill('tester')
-  await page.getByLabel('密码', { exact: true }).fill('password123')
-  await page.getByLabel('确认密码').fill('password123')
+  await page.getByLabel('密码', { exact: true }).fill('password12345')
+  await page.getByLabel('确认密码').fill('password12345')
   await page.getByRole('checkbox').check()
   await page.getByRole('button', { name: '立即注册' }).click()
   await expect(page).toHaveURL(/\/login$/)
   expect(registerPath).toBe('/api/auth/register')
   await page.getByLabel('用户名或邮箱').fill('tester')
-  await page.getByLabel('密码', { exact: true }).fill('password123')
+  await page.getByLabel('密码', { exact: true }).fill('password12345')
   await page.getByRole('button', { name: '立即登录' }).click()
   await expect(page.getByRole('heading', { name: '上传中心' })).toBeVisible()
   expect(loginPath).toBe('/api/auth/login')
@@ -38,6 +39,7 @@ test('upload, gallery details, settings, and mobile layout', async ({ page }, te
   await page.route('**/api/**', route => {
     const { pathname } = new URL(route.request().url())
     if (pathname === '/api/mounts') return route.fulfill({ json: { data: [{ id: 1, mount_key: 'main', mount_name: '主存储', provider_name: 'AList', provider_id: 1, mount_path: '/images', is_public: 1, is_backup: 0, status: 1 }] } })
+    if (pathname === '/api/settings/compression') return route.fulfill({ json: { data: { enabled: false } } })
     if (pathname === '/api/upload') return route.fulfill({ json: { image_key: 'demo.png' } })
     if (pathname === '/api/images') return route.fulfill({ json: { data: [{ id: 3, image_key: 'demo.png', original_name: 'demo.png', file_size: 1024, mime_type: 'image/png', mount_key: 'main', uploader: 'tester', description: '' }], pages: 1 } })
     if (pathname === '/api/stats') return route.fulfill({ json: { total_images: 1, total_size: 1024 } })

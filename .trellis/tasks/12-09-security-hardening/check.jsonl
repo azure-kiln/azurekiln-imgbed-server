@@ -1,0 +1,7 @@
+{"file": ".trellis/spec/backend/index.md", "reason": "Conventions and contracts that fixes must keep"}
+{"file": ".trellis/spec/backend/quality-guidelines.md", "reason": "Conventions and contracts that fixes must keep"}
+{"file": ".trellis/spec/frontend/quality-guidelines.md", "reason": "Conventions and contracts that fixes must keep"}
+{"file": ".trellis/spec/deploy/docker-deployment.md", "reason": "Conventions and contracts that fixes must keep"}
+{"file": ".trellis/spec/deploy/release-pipeline.md", "reason": "Conventions and contracts that fixes must keep"}
+{"file": ".trellis/tasks/12-09-open-api/design.md", "reason": "Conventions and contracts that fixes must keep"}
+{"file": ".trellis/tasks/12-09-media-compression-live/design.md", "reason": "Conventions and contracts that fixes must keep"}

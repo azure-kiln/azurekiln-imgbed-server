@@ -1,0 +1,5 @@
+{"file": ".trellis/tasks/12-09-media-compression-live/design.md", "reason": "Shared cross-child contract"}
+{"file": ".trellis/spec/backend/index.md", "reason": "Backend spec index"}
+{"file": ".trellis/spec/backend/quality-guidelines.md", "reason": "Backend quality rules"}
+{"file": ".trellis/spec/backend/error-handling.md", "reason": "Error handling conventions"}
+{"file": ".trellis/spec/deploy/docker-deployment.md", "reason": "Docker image contract"}
